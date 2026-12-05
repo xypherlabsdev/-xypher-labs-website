@@ -164,7 +164,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, delay: 0.75 }}
             >
-              Xypher Labs builds fast, private Android apps for money, privacy and health, with AI only where it
+              Xypher Labs builds fast, private Android apps for money, privacy, health and your battery, with AI only where it
               genuinely helps.
             </motion.p>
             <motion.div

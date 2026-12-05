@@ -40,6 +40,8 @@ export const chartOrder = [
   { id: 'autotally', color: '#C98500' },
   { id: 'sipience', color: '#3987E5' },
   { id: 'qrscan', color: '#D55181' },
+  { id: 'chargesage', color: '#9085E9' },
+  { id: 'lunova', color: '#D95926' },
 ] as const;
 
 // Copy is taken from each app's Google Play listing.
@@ -77,6 +79,22 @@ export const apps: App[] = [
     accent: '#2BE375',
   },
   {
+    id: 'chargesage',
+    name: 'ChargeSage',
+    playName: 'ChargeSage : Battery Monitor',
+    category: 'Tools',
+    smart: 'Learns your curve',
+    tagline: 'Honest numbers for every charge.',
+    description:
+      'Shows your real charging speed in live watts, scores every charge against your own history and measures true battery health in mAh. No fake boosting, and your battery history never leaves your phone.',
+    features: ['Live watts, current and time to full', 'Battery health measured in mAh', 'Stop-at-80% alarm and charging animations'],
+    url: 'https://play.google.com/store/apps/details?id=com.chargesage.app',
+    icon: 'apps/chargesage-icon.webp',
+    shots: ['apps/chargesage-1.jpg', 'apps/chargesage-2.jpg', 'apps/chargesage-3.jpg'],
+    bg: '#190B33',
+    accent: '#FFB547',
+  },
+  {
     id: 'sipience',
     name: 'Sipience',
     playName: 'Sipience : Water Reminder',
@@ -93,27 +111,43 @@ export const apps: App[] = [
     accent: '#45C8FF',
   },
   {
+    id: 'lunova',
+    name: 'Lunova',
+    playName: 'Lunova: AI Girlfriend & Chat',
+    category: 'Entertainment',
+    smart: 'Speaks your language',
+    tagline: 'Someone to talk to.',
+    description:
+      'An AI companion app with 100 characters, each with their own personality, story and way of talking. Write in English, Hindi, Hinglish or any other language and they reply in the same one. No email or phone number needed. For adults 18+.',
+    features: ['100 AI companions to chat with', 'Replies in your language and script', 'Voice calls, voice notes and photos'],
+    url: 'https://play.google.com/store/apps/details?id=com.lunova.app',
+    icon: 'apps/lunova-icon.webp',
+    shots: ['apps/lunova-1.jpg', 'apps/lunova-2.jpg', 'apps/lunova-3.jpg'],
+    bg: '#230A1C',
+    accent: '#FF7A9C',
+  },
+  {
     id: 'qrscan',
     name: 'QR & Barcode Scanner',
     playName: 'QR Scanner & Barcode Scanner',
     category: 'Utility',
     smart: 'ML Kit vision',
-    tagline: 'Point. Tap. Done.',
+    tagline: 'Any code. Instantly.',
     description:
-      'Scans any QR code or barcode in milliseconds, even in low light, and creates your own codes for Wi-Fi, contacts and links. Fast, private and works offline.',
-    features: ['EAN, UPC, Code 128, Data Matrix and more', 'Create QR codes for Wi-Fi and contacts', 'Scan straight from your gallery'],
+      'Reads any QR code or barcode the moment you point at it, warns you before you open a risky link, and makes styled QR codes for Wi-Fi, contacts and links. No account, and it all works offline.',
+    features: ['EAN, UPC, Code 128, Data Matrix and more', 'Link safety check before you tap', 'Styled QR codes for Wi-Fi and contacts'],
     url: 'https://play.google.com/store/apps/details?id=com.xypher.qrscanpro',
     icon: 'apps/qr-icon.webp',
     shots: ['apps/qr-1.jpg', 'apps/qr-2.jpg', 'apps/qr-3.jpg'],
-    bg: '#170F38',
-    accent: '#A48BFF',
+    bg: '#15120A',
+    accent: '#FFD21F',
   },
 ];
 
 export const principles = [
   {
     title: 'Useful first',
-    body: 'Every app starts with one everyday problem: tracking money, guarding private apps, drinking enough water. If a feature does not help with that problem, it does not ship.',
+    body: 'Every app starts with one everyday problem: tracking money, guarding private apps, drinking enough water, charging your phone right. If a feature does not help with that problem, it does not ship.',
   },
   {
     title: 'Private by default',
@@ -143,6 +177,5 @@ export const stack = [
 // Shown in the Lab terminal. Edit freely: these describe experiments, not announced products.
 export const experiments = [
   { id: 'on-device-ocr', what: 'reads cards and receipts offline', status: 'testing' },
-  { id: 'battery-iq', what: 'learns how your battery is ageing', status: 'building' },
   { id: 'doc-assistant', what: 'answers questions about your PDFs', status: 'prototype' },
 ];
