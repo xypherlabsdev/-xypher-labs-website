@@ -26,7 +26,7 @@ npm run preview   # serves the built dist/ locally
 ## Sections
 
 1. **Hero**: the app icon blown up to full screen with the X in 3D. Scrolling folds it back into the icon tile.
-2. **Apps**: the four live Play Store apps as cards that pin and stack while you scroll.
+2. **Apps**: the six live Play Store apps as cards that pin and stack while you scroll.
 3. **Approach**: three principles; each one slides a piece of the logo into place.
 4. **Built with**: tech stack marquee.
 5. **Lab**: a working terminal (`help`, `apps`, `lab`, `open autotally`, `decode` …).

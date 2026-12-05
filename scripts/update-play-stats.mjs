@@ -9,6 +9,8 @@ const APPS = {
   applock: 'com.vaultx.applock',
   sipience: 'com.xypherlabs.sipience',
   qrscan: 'com.xypher.qrscanpro',
+  chargesage: 'com.chargesage.app',
+  lunova: 'com.lunova.app',
 };
 
 const toNumber = (label) => {

@@ -7,9 +7,12 @@ import '../styles/lab.css';
 
 type Line = { kind: 'in' | 'out' | 'dim' | 'err' | 'ok'; text: string };
 
-const APP_KEYS: Record<string, string> = { autotally: 'autotally', applock: 'applock', sipience: 'sipience', qr: 'qrscan', qrscan: 'qrscan' };
+const APP_KEYS: Record<string, string> = { autotally: 'autotally', applock: 'applock', sipience: 'sipience', qr: 'qrscan', qrscan: 'qrscan', chargesage: 'chargesage', charge: 'chargesage', lunova: 'lunova' };
 
-const rot13 = (s: string) =>
+// Column width for the `apps` listing, so a long category ("entertainment") doesn't break the alignment.
+const CATEGORY_WIDTH = Math.max(...apps.map((a) => a.category.length));
+
+const rot13 =(s: string) =>
   s.replace(/[a-z]/gi, (c) => {
     const base = c <= 'Z' ? 65 : 97;
     return String.fromCharCode(((c.charCodeAt(0) - base + 13) % 26) + base);
@@ -42,7 +45,7 @@ function run(raw: string, narrow: boolean): Line[] | 'clear' {
                 { kind: 'out', text: `  ${a.id.padEnd(11)} ${a.category.toLowerCase()}` },
                 { kind: 'dim', text: `    ${a.tagline.toLowerCase()}` },
               ]
-            : [{ kind: 'out', text: `  ${a.id.padEnd(11)} ${a.category.toLowerCase().padEnd(9)} ${a.tagline.toLowerCase()}` }],
+            : [{ kind: 'out', text: `  ${a.id.padEnd(11)} ${a.category.toLowerCase().padEnd(CATEGORY_WIDTH)} ${a.tagline.toLowerCase()}` }],
         ),
         { kind: 'dim', text: "type 'open autotally' to see one on Google Play" },
       ];

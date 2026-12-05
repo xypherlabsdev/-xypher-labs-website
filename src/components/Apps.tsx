@@ -62,8 +62,8 @@ export function Apps() {
           <RevealLines
             as="h2"
             className="apps__title display"
-            label="Four apps, live on Google Play."
-            lines={['Four apps,', 'live on Google Play.']}
+            label="Six apps, live on Google Play."
+            lines={['Six apps,', 'live on Google Play.']}
           />
         </div>
         <FadeUp className="apps__intro">
